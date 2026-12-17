@@ -29,7 +29,7 @@ Muskel nicht anspannen. Dadurch können Sie bei der Analyse Ihrer
 Daten besser die Zeitpunkte der Kontraktion identifizieren.** 
 Führen Sie eine Analyse im Frequenzspektrum zu Beginn, in der Mitte
 und am Ende jedes der drei Ermüdungsexperimente durch (insgesamt 9).
-Zeichnen Sie eines der 9 Leistungsspektren von einem Ihrer Gruppenmitglieder auf (beachten Sie, dass MainCode3 alle 9 Plots enthalten sollte). Die Darstellung sollte das rohe Leistungsspektrum, das gefilterte Leistungsspektrum und die Medianfrequenz des gefilterten Leistungsspektrums enthalten (Siehe Abb. [1.11](../assets/img/ausFilEMG.bmp), Abb. [1.12](../assets/img/Filtered_frequencySpectrum_corrected_Abb1_12.png) und Abbildung [1.13](../assets/img/ermMed.bmp)). **(1 Abbildung; 2 Punkte)**
+Zeichnen Sie eines der 9 Leistungsspektren von einem Ihrer Gruppenmitglieder auf. Die Darstellung sollte das rohe Leistungsspektrum, das gefilterte Leistungsspektrum und die Medianfrequenz des gefilterten Leistungsspektrums enthalten (Siehe Abb. [1.11](../assets/img/ausFilEMG.bmp), Abb. [1.12](../assets/img/Filtered_frequencySpectrum_corrected_Abb1_12.png) und Abbildung [1.13](../assets/img/ermMed.bmp)). **(1 Abbildung; 2 Punkte)**
 
 7.- Erläutern Sie mit Worten und Diagrammen, wie das Leistungsspektrum
 den Frequenzgehalt des gemessenen EMGs darstellt. Hinweis: Erläutern Sie
